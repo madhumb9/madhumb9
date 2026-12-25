@@ -19,6 +19,17 @@
 - [madhumb9](https://github.com/madhumb9/madhumb9) · ★ 0
 
 </details>
+<details>
+<summary><b>💻 Technical Skills</b></summary>
+<br/>
+
+- <b>Programming:</b> Python, SQL
+- <b>Generative AI:</b> RAG, LangChain, LangGraph, LLMs, Prompt Engineering
+- <b>Frameworks:</b> Streamlit, FastAPI, Gradio
+- <b>Vector Database:</b> ChromaDB
+- <b>AI Tools:</b> Hugging Face Embeddings, Ollama, Gemini
+
+</details>
 
 <details>
 <summary><b>🧰 Stack</b></summary>
